@@ -11,7 +11,7 @@ or the blocked report (see "blocked report" below) is written
    worktree only when this checkout holds uncommitted work you did not make, placed next to this checkout as
    `../pumpkin-carve-wt-<branch>`
 3. make the smallest change that passes the check
-4. run the checks (commands below; the list says when there are none). a failed hook or check means fix and run again
+4. run the checks in the commands section below. a failed hook or check means fix and run again
 5. commit, one commit per unit of work, conventional prefix (`feat`, `fix`, `docs`, `chore`, `test`, `refactor`),
    body says why
 6. push and open the pull request in the same session: `git push -u origin <branch>`, then `gh pr create`. the
