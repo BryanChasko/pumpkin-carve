@@ -1,5 +1,7 @@
 # pumpkin-carve
 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 build a jack-o-lantern in blender, then finish it in photocraft.
 the process: squash a sphere into a ribbed pumpkin, sweep a bark
 stem along a curve, cut the eyes and grin through the rind with
